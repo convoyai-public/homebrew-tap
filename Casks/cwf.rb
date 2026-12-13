@@ -88,28 +88,28 @@ cask "cwf" do
     end
   end
 
-  version "0.23.3"
+  version "0.24.0"
 
   on_macos do
     on_arm do
-      sha256 "be98ecf641d97df1dc4096e46c3dced58e9c767b18af96a881d20690e15734b7"
+      sha256 "ecbdba2d47dc3981a68f9857e30586787bbf69cdb81cca1f47f276437f3484b6"
       url "https://github.com/convoyai/eng-dev-tooling/releases/download/v#{version}/cwf_#{version}_darwin_arm64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
     on_intel do
-      sha256 "ec822bf6c114b6deded1372bd835ad62388a42febc849d994d6ea30c31159a7c"
+      sha256 "49129d0d4c3d4624d7df8405691ff840aab20564e49a697c86ff1bcea0a980b6"
       url "https://github.com/convoyai/eng-dev-tooling/releases/download/v#{version}/cwf_#{version}_darwin_amd64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
   end
   on_linux do
     on_arm do
-      sha256 "3f4c37fd51666ac0ba6b6ca8a3ab92d7c0e46c0c61a19488d3adf64b03af44ce"
+      sha256 "b4c9eb3d72ea515bf14fc099b15a765f0c750e1736ccc8f8d56b541de61556e3"
       url "https://github.com/convoyai/eng-dev-tooling/releases/download/v#{version}/cwf_#{version}_linux_arm64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
     on_intel do
-      sha256 "f1367f1acb322c12fdb379dff609306b38b802078588d011fe796bd783429ac4"
+      sha256 "6ec399f3cf30618e636a769be4a5c40895a82b8e725e26e15d8a196b12ee8aa7"
       url "https://github.com/convoyai/eng-dev-tooling/releases/download/v#{version}/cwf_#{version}_linux_amd64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
