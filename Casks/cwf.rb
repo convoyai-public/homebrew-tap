@@ -88,28 +88,28 @@ cask "cwf" do
     end
   end
 
-  version "0.25.10"
+  version "0.26.0"
 
   on_macos do
     on_arm do
-      sha256 "7fc6cc6929fa4346ff9539af9362359dae263549b3afe94f5529335322c4cf83"
+      sha256 "bc85a0390ebb49b424a4fb54bafde4f4943f740b027c8b10b2f6820524b97599"
       url "https://github.com/convoyai/eng-dev-tooling/releases/download/v#{version}/cwf_#{version}_darwin_arm64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
     on_intel do
-      sha256 "5b9d753e7f0fc711f72368a69953607d2643cf80701b83914fdd1050ffd09ff3"
+      sha256 "77d13c0d12dfb1ae1346a54e47abb2931d3117ba917cf3612635813f0b3e90f2"
       url "https://github.com/convoyai/eng-dev-tooling/releases/download/v#{version}/cwf_#{version}_darwin_amd64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
   end
   on_linux do
     on_arm do
-      sha256 "39367ad04687af63323e9d8f341536af49be280cb5ebb56070575ca04295180c"
+      sha256 "6032160132bedf85ce9c30111ab65319aaad0d08ec564d41ded78839718de974"
       url "https://github.com/convoyai/eng-dev-tooling/releases/download/v#{version}/cwf_#{version}_linux_arm64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
     on_intel do
-      sha256 "37b8cde604ea87de15dcf73827ad1f45b247b50e39af1bee214796d69a596eb1"
+      sha256 "be5a903cd92c27c489b18a856edbd6be7eb2d8b33e3d55e207c1440ff32397ab"
       url "https://github.com/convoyai/eng-dev-tooling/releases/download/v#{version}/cwf_#{version}_linux_amd64.tar.gz",
         using: GitHubPrivateRepositoryReleaseDownloadStrategy
     end
@@ -129,9 +129,9 @@ cask "cwf" do
 
   binary "cwf"
 
-  # No zap stanza required
+  zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     cwf needs a sibling checkout of the eng-dev-tooling "Tools Repo" (the repo this
     formula is built from — it contains the .cwf-tools-repo and sandcat/profiles/
     markers) to
